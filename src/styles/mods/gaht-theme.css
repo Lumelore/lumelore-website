@@ -19,3 +19,71 @@ section {
     padding-left: 1rem;
     padding-right: 1rem;
 }
+
+.crafting-section {
+    min-height: 8rem;
+}
+
+.wiki-section {
+    display: flex;
+    justify-content: flex-start;
+    gap: 16px; 
+    padding: 1rem; 
+    flex-wrap: wrap;
+}
+
+.wiki-box {
+    /*
+    display: inline-flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 8px;
+    align-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 8px;*/
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px; 
+
+    width: 128px;
+    height: 128px;
+
+    text-decoration: none;
+    text-wrap: balance;
+    
+    user-select: none;
+    color: inherit;
+
+    background: linear-gradient(0deg, #00000080 100%, #52525280 100%);
+    backdrop-filter: blur(1px);
+    border: 3px solid rgba(255, 255, 255, 0.582);
+    box-shadow: 6px 6px 0px -1px rgba(0,0,0,0.6) inset;
+    
+    transition: background-color 0.2s ease-in;
+}
+
+.wiki-box-icon {
+    grid-area: 1 / 1 / 3 / 2;
+    justify-self: center;
+    align-self: center;
+    image-rendering: pixelated;
+}
+
+.wiki-box-text {
+    grid-area: 3 / 1 / 4 / 2;
+    justify-self: center;
+    align-self: center;
+    text-align: center;
+    max-width: 120px;
+    text-wrap: balance;
+}
+
+a.wiki-box:hover {
+    background: linear-gradient(0deg, #00000080 0%, #52525280 100%);
+    border: 3px solid white;
+    cursor: pointer;
+}
