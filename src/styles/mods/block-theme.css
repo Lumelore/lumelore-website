@@ -6,6 +6,12 @@ html {
     font-size: large;
 }
 
+::selection {
+        background-color: #a050a6;
+        color: aliceblue;
+    }
+
+
 aside {
     display: flex;
     justify-content: center;
@@ -94,7 +100,7 @@ main {
 
 
 #go-back-img {
-    background-image: url('/theme/block/back-sign-dark.png');
+    background-image: url('/theme/block/home-sign-dark.png');
     background-repeat: norepeat;
     background-size: 72px 144px;
 
@@ -149,7 +155,12 @@ main {
 
     html {
         background-color: aliceblue;
-        color: black;
+        color: rgb(47, 48, 48);
+    }
+
+    ::selection {
+        background-color: #e0b8ce;
+        color: rgb(47, 48, 48);
     }
 
     aside, nav {
@@ -182,12 +193,18 @@ main {
     }
 
     #go-back-img {
-        background-image: url('/theme/block/back-sign-light.png');
+        background-image: url('/theme/block/home-sign-light.png');
     }
 
     #wiki-img {
         background-image: url('/theme/block/wiki-sign-light.png');
         
+    }
+
+    .rect-box {
+        border: 3px solid rgb(202, 147, 177);
+        box-shadow: 6px 6px 0px -1px rgba(0,0,0,0.35) inset;
+        color: aliceblue;
     }
 
 }
