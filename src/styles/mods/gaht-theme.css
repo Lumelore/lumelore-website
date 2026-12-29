@@ -25,11 +25,12 @@ section {
 }
 
 .wiki-section {
-    display: flex;
-    justify-content: flex-start;
-    gap: 16px; 
     padding: 1rem; 
-    flex-wrap: wrap;
+
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, 128px); /* 2nd param should be child width */
+    gap: 16px;
+    justify-content: space-evenly; 
 }
 
 .wiki-box {
@@ -86,4 +87,12 @@ a.wiki-box:hover {
     background: linear-gradient(0deg, #00000080 0%, #52525280 100%);
     border: 3px solid white;
     cursor: pointer;
+}
+
+@media (prefers-color-scheme: light) { 
+    .wiki-box {
+        border: 3px solid rgb(202, 147, 177);
+        box-shadow: 6px 6px 0px -1px rgba(0,0,0,0.35) inset;
+        color: aliceblue;
+    }
 }
